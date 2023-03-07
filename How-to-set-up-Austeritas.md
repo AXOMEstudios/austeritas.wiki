@@ -26,6 +26,7 @@
 6. **When running in production, make sure that `DEBUG` is set to `False`**!
 7. Write the changes and exit.
 
+## Configuration
 You are almost all set! You do now have to run the server using the web server of your favour, a.E. gunicorn + nginx.\
 You can install nginx using `sudo apt install nginx`.\
 gunicorn is installed using `pip install gunicorn`.\
@@ -78,7 +79,7 @@ To configurate these, follow the steps:
 * RUN the server if you did the `nginx` + `gunicorn` part yourself, without the tutorial above.
 * CONTINUE READING if you did the tutorial above.
 
-### Ensuring the webserver is boot-safe
+## Ensuring the webserver is boot-safe
 We're pretty much done, there's just one very important last thing to do. We have to ensure the Austeritas server keeps itself up. That's easy.
 Follow the steps below:
 1. Run `sudo apt install supervisor`
