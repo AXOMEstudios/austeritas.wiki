@@ -35,16 +35,16 @@ To configurate these, follow the steps:
 1. `sudo rm /etc/nginx/sites-enabled/default`
 2. `sudo nano /etc/nginx/sites-enabled/austeritas`
 3. Enter the following code, replacing `ENTER_YOUR_SERVER_IP` with your server's IP, a.E. `12.34.123.456`. Replace "USERNAME" with your username:
-`server {
-    listen 9002;
-    server_name ENTER_YOUR_SERVER_IP;
-    location /static {
-        alias /home/USERNAME/austeritas/static;
-    }
-    location / {
-        proxy_pass http://localhost:8000;
-        include /etc/nginx/proxy_params;
-        proxy_redirect off;
+`server {\
+    listen 9002;\
+    server_name ENTER_YOUR_SERVER_IP;\
+    location /static {\
+        alias /home/USERNAME/austeritas/static;\
+    }\
+    location / {\
+        proxy_pass http://localhost:8000;\
+        include /etc/nginx/proxy_params;\
+        proxy_redirect off;\
 }`
 4. Save and exit the file. Then run `sudo systemctl restart nginx`
 
@@ -59,20 +59,20 @@ To configurate these, follow the steps:
 5. Stop the server by hitting `CTRL` + `C`.
 6. Paste the JSON into `austeritas_config.json` on your server: `nano austeritas_config.json`
 **Before:**
-`{
-    "users": [],
-    "autoban_settings": {
-        ...
-    }
+`{\
+    "users": [],\
+    "autoban_settings": {\
+        ...\
+    }\
 }`
 **After pasting:**
-`{
-    "users": [
-        {"name": "marcel", "password": "$2b$1..."}
-    ],
-    "autoban_settings": {
-        ...
-    }
+`{\
+    "users": [\
+        {"name": "marcel", "password": "$2b$1..."}\
+    ],\
+    "autoban_settings": {\
+        ...\
+    }\
 }`
 7. Save the changes, then:
 * RUN the server if you did the `nginx` + `gunicorn` part yourself, without the tutorial above.
@@ -84,17 +84,16 @@ Follow the steps below:
 1. Run `sudo apt install supervisor`
 2. Run `sudo nano /etc/supervisor/conf.d/austeritas.conf`
 3. Write into the file (replace USERNAME with your username):
-`[program:austeritas]
-directory=/home/USERNAME/austeritas
-command=/home/USERNAME/austeritas/venv/bin/gunicorn -w 2 'austeritas:create_app()'
-user=USERNAME
-autostart=true
-autorestart=true
-stopasgroup=true
-killasgroup=true
-stderr_logfile=/var/log/austeritas/austeritas.err.log
-stdout_logfile=/var/log/austeritas/austeritas.out.log
-`
+`[program:austeritas]\
+directory=/home/USERNAME/austeritas\
+command=/home/USERNAME/austeritas/venv/bin/gunicorn -w 2 'austeritas:create_app()'\
+user=USERNAME\
+autostart=true\
+autorestart=true\
+stopasgroup=true\
+killasgroup=true\
+stderr_logfile=/var/log/austeritas/austeritas.err.log\
+stdout_logfile=/var/log/austeritas/austeritas.out.log`
 4. Run `sudo mkdir -p /var/log/austeritas`
 5. Run `sudo touch /var/log/austeritas/austeritas.err.log` and `sudo touch /var/log/austeritas/austeritas.out.log`
 6. Restart the supervisor by running `sudo supervisorctl reload`
