@@ -13,7 +13,7 @@
 ### Doing the installation
 1. Clone the repository into an empty folder on your server:
 `git clone https://github.com/AXOMEstudios/austeritas.git .`
-2. Initialize the directory:\
+2. Initialize the directory by running these commands:\
 `python3 -m venv venv`\
 `source venv/bin/activate`\
 `pip install -r requirements.txt`\
@@ -26,4 +26,6 @@
 6. **When running in production, make sure that `DEBUG` is set to `False`**!
 7. Write the changes and exit.
 
-You are all set! You do now have to run 
+You are all set! You do now have to run the server using the web server of your favour, a.E. gunicorn + nginx.\
+You can install nginx using `sudo apt install nginx`.\
+gunicorn is installed using `pip install gunicorn`.
