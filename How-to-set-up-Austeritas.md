@@ -14,10 +14,10 @@
 1. Clone the repository into an empty folder on your server:
 `git clone https://github.com/AXOMEstudios/austeritas.git .`
 2. Initialize the directory:
-`python3 -m venv venv`
-`source venv/bin/activate`
-`pip install -r requirements.txt`
-`python3 install.py confirm`
+`python3 -m venv venv`\
+`source venv/bin/activate`\
+`pip install -r requirements.txt`\
+`python3 install.py confirm`\
 `deactivate`
 3. Open constants.py using an editor, a.E. nano:
 `nano constants.py`
