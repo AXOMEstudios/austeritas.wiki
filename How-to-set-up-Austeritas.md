@@ -13,7 +13,7 @@
 ### Doing the installation
 1. Clone the repository into an empty folder on your server:
 `git clone https://github.com/AXOMEstudios/austeritas.git .`
-2. Initialize the directory:
+2. Initialize the directory:\
 `python3 -m venv venv`\
 `source venv/bin/activate`\
 `pip install -r requirements.txt`\
