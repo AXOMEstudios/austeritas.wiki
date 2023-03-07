@@ -34,7 +34,7 @@ If you already know how to do these steps, scroll down until you reach "Setting 
 To configurate these, follow the steps:
 1. `sudo rm /etc/nginx/sites-enabled/default`
 2. `sudo nano /etc/nginx/sites-enabled/austeritas`
-3. Enter the following code, replacing `ENTER_YOUR_SERVER_IP` with your server's IP, a.E. `12.34.123.456`. Replace "USERNAME" with your username:
+3. Enter the following code, replacing `ENTER_YOUR_SERVER_IP` with your server's IP, a.E. `12.34.123.456`. Replace "USERNAME" with your username:\
 `server {`\
 `    listen 9002;`\
 `    server_name ENTER_YOUR_SERVER_IP;`\
@@ -58,14 +58,14 @@ To configurate these, follow the steps:
 4. Submit the form. Copy the JSON you see in the bottom left in your screen.
 5. Stop the server by hitting `CTRL` + `C`.
 6. Paste the JSON into `austeritas_config.json` on your server: `nano austeritas_config.json`
-**Before:**
+**Before:**\
 `{`\
 `    "users": [],`\
 `    "autoban_settings": {`\
 `        ...`\
 `    }`\
-`}`
-**After pasting:**
+`}`\
+**After pasting:**\
 `{`\
 `    "users": [`\
 `        {"name": "marcel", "password": "$2b$1..."}`\
@@ -83,7 +83,7 @@ We're pretty much done, there's just one very important last thing to do. We hav
 Follow the steps below:
 1. Run `sudo apt install supervisor`
 2. Run `sudo nano /etc/supervisor/conf.d/austeritas.conf`
-3. Write into the file (replace USERNAME with your username):
+3. Write into the file (replace USERNAME with your username):\
 `[program:austeritas]`\
 `directory=/home/USERNAME/austeritas`\
 `command=/home/USERNAME/austeritas/venv/bin/gunicorn -w 2 'austeritas:create_app()'\
