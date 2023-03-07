@@ -86,7 +86,7 @@ Follow the steps below:
 3. Write into the file (replace USERNAME with your username):\
 `[program:austeritas]`\
 `directory=/home/USERNAME/austeritas`\
-`command=/home/USERNAME/austeritas/venv/bin/gunicorn -w 2 'austeritas:create_app()'\
+`command=/home/USERNAME/austeritas/venv/bin/gunicorn -w 2 'austeritas:create_app()'`\
 `user=USERNAME`\
 `autostart=true`\
 `autorestart=true`\
