@@ -17,8 +17,7 @@
 `python3 -m venv venv`\
 `source venv/bin/activate`\
 `pip install -r requirements.txt`\
-`python3 install.py confirm`\
-`deactivate`
+`python3 install.py confirm`
 3. Open constants.py using an editor, a.E. nano:
 `nano constants.py`
 4. Change the value `False` for the variable `ALLOW_NEW_USERS` to `True`.
@@ -98,5 +97,6 @@ Follow the steps below:
 4. Run `sudo mkdir -p /var/log/austeritas`
 5. Run `sudo touch /var/log/austeritas/austeritas.err.log` and `sudo touch /var/log/austeritas/austeritas.out.log`
 6. Restart the supervisor by running `sudo supervisorctl reload`
+7. You may also leave the venv by using `deactivate`.
 
 😊 That's everything! You're done setting up your Austeritas server and may now try it out as much as you like!
