@@ -3,7 +3,7 @@ Austeritas has a zero-tolerance model for handling cheaters. Everyone caught wil
 The server software will fetch the list of banned players everytime on startup from GitHub in order to keep the list up-to-date.
 
 ## What happens when a player is globally banned?
-Austeritas will immediately ban all players it encounters on the server permanently. This will always happen as long as Austeritas is aware of the player. The server admin has to decide between using Austeritas or letting hackers enter the server.
+Austeritas will immediately ban all players known to be cheating on the server permanently. This will always happen as long as Austeritas is aware of the player. The server admin has to decide between using Austeritas or letting hackers enter the server.
 
 ## Report a cheating player
 You are free to send us a list of Gamertags from cheaters/hackers, but you need to provide sufficient proof for those.
