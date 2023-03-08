@@ -2,13 +2,7 @@
 
 ## Installation
 ### Requirements
-* OS: Ubuntu (tested with LTS 22.04)
-* Screen session running the server
-* Opened port for Austeritas (port 9002)
-* at least 128MB guaranteed RAM
-* at least 256MB free storage left
-* elevated privileges for installation
-* Python version >3.8
+Please check the requirements to run Austeritas [**here**](https://github.com/AXOMEstudios/austeritas/wiki/Requirements-to-run-Austeritas-on-your-server).
 
 ### Doing the installation
 1. Clone the repository into an empty folder called "austeritas" in your user's `home` directory on your server (a.E. `/home/user/austeritas`):
