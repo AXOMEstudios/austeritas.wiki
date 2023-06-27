@@ -9,6 +9,6 @@ Austeritas will immediately ban all players known to be cheating on the server p
 You are free to send us a list of Gamertags from cheaters/hackers, but you need to provide sufficient proof for those.
 Sufficient proof that shows the players are hacking includes:
 * a video of the player hacking + proof the server is public and not associated to you
-* a screenshot of an anticheat ban message from the server chat of CubeCraft, The Hive or Mineplex
+* a screenshot of an anticheat ban message from the server chat of CubeCraft, The Hive or other popular servers.
 * a link to forum pages containing validated, admin-made entries about cheaters
 You may submit this information using an Issue. 
